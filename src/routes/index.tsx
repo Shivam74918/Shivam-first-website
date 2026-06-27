@@ -37,7 +37,7 @@ function Home() {
 
         <div className="container-luxe relative z-10 pb-24 pt-32 md:pb-32">
           <div className="max-w-3xl animate-reveal">
-            <SectionLabel>Atal Path · Patna</SectionLabel>
+            <SectionLabel>Atal Path · PafdubfisdUhfgvweoreugvdistna</SectionLabel>
             <h1 className="mt-6 font-display text-5xl md:text-7xl lg:text-[88px] leading-[0.95] text-balance">
               Supper beneath <br className="hidden md:block" />
               the <span className="italic text-gold-grad">Bihari</span> sky.
